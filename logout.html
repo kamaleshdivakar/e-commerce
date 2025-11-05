@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logout</title>
+    <style rel="stylesheet">
+        .thankyou-wrapper {
+            width: 100%;
+            height: auto;
+            margin: auto;
+            background: #ffffff;
+            padding: 10px 0px 50px;
+        }
+
+        h1 {
+            font: 100px;
+            font-family: 'poppins';
+            text-align: center;
+            color: #333333;
+            font-weight: 600;
+            padding: 0px 10px 10px;
+        }
+
+        h3{
+            font: 80px;
+            font-family: 'poppins';
+            text-align: center;
+            color: #333333;
+            font-weight: 600;
+            padding: 0px 10px 10px;
+        }
+        
+
+        p 
+        {
+            font: 26px 'poppins';
+            text-align: center;
+            color: #333333;
+            padding: 5px 10px 10px;
+        }
+
+        #ad 
+        {
+            font: 26px 'poppins';
+            text-align: center;
+            color: red;
+            padding: 5px 10px 10px;
+        }
+
+        a {
+            font: 45px;
+            font-family: poppins;
+            text-align: center;
+            color: #ffffff;
+            display: block;
+            text-decoration: none;
+            width: 150px;
+            background: #E47425;
+            margin: 10px auto 0px;
+            padding: 15px 20px 15px;
+            border-bottom: 5px solid #F96700;
+        }
+
+        @media only screen and (max-width:700px) {
+            .login-main-wrapper {
+                display: flex;
+                align-content: center;
+            }
+        }
+    </style>
+    <h3 id="right"> Time is <span id="time"> </span></h3>
+    <script type="text/javascript">
+        var datetime = new Date();
+        console.log(datetime);
+        document.getElementById("time").textContent = datetime;
+    </script>
+</head>
+
+<body>
+    <p id="ad">Logout Successfull...</p>
+    <section class="login-main-wrapper">
+        <div class="main-container">
+            <div class="login-main-container">
+                <div class="thankyou-wrapper">
+                    <h1><img src="images/thankyou.webp" alt="thanks"></h1>
+                    <p>for Visiting us, we will get in touch with you soon... </p>
+                    <a href="login.html">Back to Login</a>
+                </div>
+
+    </section>
+</body>
+
+</html>
